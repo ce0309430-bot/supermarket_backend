@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>后台管理系统-首页</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; background-color: #f4f6f9; color: #333; }
+        .sidebar { width: 220px; background-color: #2c3e50; min-height: 100vh; color: white; position: fixed; }
+        .sidebar h2 { text-align: center; font-size: 18px; padding: 20px 0; margin: 0; background: #1a252f; }
+        .menu-list { list-style: none; padding: 0; margin: 0; }
+        .menu-list li { padding: 15px 20px; color: #ecf0f1; font-size: 14px; border-left: 4px solid transparent; cursor: pointer; transition: all 0.2s; }
+        .menu-list li.active, .menu-list li:hover { background: #34495e; border-left-color: #3498db; color: white; }
+        .main-wrapper { margin-left: 220px; flex: 1; }
+        .top-bar { background: white; padding: 15px 30px; display: flex; justify-content: flex-end; align-items: center; border-bottom: 1px solid #e1e4e8; }
+        .content-area { padding: 30px; }
+        .content-area h2 { margin-top: 0; font-size: 22px; margin-bottom: 25px; }
+        .profile-card { background: white; padding: 30px; border-radius: 6px; border: 1px solid #e1e4e8; max-width: 600px; }
+        .profile-card h3 { margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 15px; color: #2c3e50; }
+        .info-grid { display: grid; grid-template-columns: 120px 1fr; gap: 15px; font-size: 15px; margin-top: 20px; }
+        .info-label { color: #7f8c8d; font-weight: bold; }
+        .info-value { color: #2c3e50; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>超市收银管理后台</h2>
+        <ul class="menu-list">
+            <li class="active" onclick="window.location.href='admin_index.html'">📊 个人信息概览</li>
+            <li onclick="window.location.href='admin_goods.html'">📦 商品基础管理</li>
+            <li onclick="window.location.href='admin_goods_add.html'">➕ 新增商品录入</li>
+            <li onclick="window.location.href='admin_order.html'">📜 历史订单流水</li>
+            <li onclick="window.location.href='index.html'" style="background:#453cc0; margin-top:20px; text-align:center;">返回前台首页</li>
+        </ul>
+    </div>
+
+    <div class="main-wrapper">
+        <div class="top-bar">
+            <span style="font-size: 14px; color: #555;">欢迎登录，系统管理员：<strong>Admin</strong></span>
+        </div>
+
+        <div class="content-area">
+            <h2>工作台首页</h2>
+            <div class="profile-card">
+                <h3>📋 管理员个人账号信息</h3>
+                <div class="info-grid">
+                    <div class="info-label">职员姓名：</div>
+                    <div class="info-value">郑策</div>
+                    
+                    <div class="info-label">所属部门：</div>
+                    <div class="info-value">cqstc</div>
+                    
+                    <div class="info-label">安全角色：</div>
+                    <div class="info-value">管理员 (Super Admin)</div>
+                    
+                    <div class="info-label">登录账号：</div>
+                    <div class="info-value">1111111</div>
+                    
+                    <div class="info-label">上次登录：</div>
+                    <div class="info-value">2026-06-01 19:30:12</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

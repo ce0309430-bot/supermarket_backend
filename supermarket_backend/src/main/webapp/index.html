@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>线上超市 - 首页</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f6f9; color: #333; }
+        .top-nav { background-color: #2c3e50; color: white; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .top-nav h1 { margin: 0; font-size: 22px; letter-spacing: 1px; }
+        .search-box { display: flex; width: 450px; }
+        .search-box input { flex: 1; padding: 10px 15px; border: none; border-radius: 4px 0 0 4px; outline: none; font-size: 14px; }
+        .search-box button { background-color: #34495e; color: white; border: none; padding: 10px 25px; border-radius: 0 4px 4px 0; cursor: pointer; font-size: 14px; transition: background 0.2s; }
+        .search-box button:hover { background-color: #1a252f; }
+        .nav-links a { color: #ecf0f1; text-decoration: none; margin-left: 25px; font-size: 15px; transition: color 0.2s; }
+        .nav-links a:hover { color: #3498db; }
+        .banner { background: linear-gradient(135deg, #34495e, #2c3e50); color: white; height: 320px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .banner h2 { font-size: 36px; margin: 0 0 15px 0; letter-spacing: 2px; }
+        .banner p { font-size: 18px; margin: 0; color: #bdc3c7; }
+        .main-container { max-width: 1200px; margin: 30px auto; padding: 0 20px; display: flex; gap: 30px; }
+        .category-sidebar { width: 220px; background: white; border-radius: 6px; padding: 10px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.05); height: fit-content; }
+        .category-sidebar h3 { font-size: 16px; padding: 10px 20px; margin: 0; color: #7f8c8d; border-bottom: 1px solid #f4f6f9; }
+        .category-list { list-style: none; padding: 0; margin: 0; }
+        .category-list li { padding: 12px 20px; font-size: 14px; cursor: pointer; transition: all 0.2s; color: #2c3e50; }
+        .category-list li.active, .category-list li:hover { background-color: #5c6bc0; color: white; font-weight: bold; }
+        .goods-section { flex: 1; }
+        .section-title { font-size: 20px; color: #2c3e50; margin-top: 0; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+        .section-title a { font-size: 14px; color: #3498db; text-decoration: none; }
+        .goods-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .goods-card { background: white; padding: 15px; border-radius: 6px; display: flex; flex-direction: column; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .goods-card:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+        .img-placeholder { width: 100%; height: 160px; background: #f8f9fa; margin-bottom: 12px; border-radius: 4px; overflow: hidden; }
+        .img-placeholder img { width: 100%; height: 100%; object-fit: cover; }
+        .goods-title { font-size: 14px; color: #2c3e50; line-height: 20px; height: 40px; overflow: hidden; margin-bottom: 12px; }
+        .goods-card:hover .goods-title { color: #3498db; }
+        .price-row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+        .price-tag { color: #e74c3c; font-size: 18px; font-weight: bold; }
+        .btn-cart { background-color: #5c6bc0; color: white; border: none; padding: 8px 14px; border-radius: 4px; font-size: 12px; font-weight: bold; cursor: pointer; transition: background 0.2s; }
+        .btn-cart:hover { background-color: #3f51b5; }
+        .footer { text-align: center; padding: 40px 0; color: #95a5a6; font-size: 14px; border-top: 1px solid #e1e4e8; margin-top: 50px; background: white; }
+    </style>
+</head>
+<body>
+<div class="top-nav">
+    <h1>🛒 线上超市</h1>
+    <div class="search-box">
+        <input type="text" placeholder="搜索您需要的商品...">
+        <button>搜索</button>
+    </div>
+    <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="goods_list.html">商品列表</a>
+        <a href="cart.html">购物车</a>
+        <a href="admin_index.html">后台管理</a>
+    </div>
+</div>
+
+<div class="banner">
+    <h2>🎉 年中大促 狂欢开启</h2>
+    <p>全场生鲜零食满 99 减 20，正品保障，极速送达</p>
+</div>
+
+<div class="main-container">
+    <div class="category-sidebar">
+        <h3>商品分类</h3>
+        <ul class="category-list">
+            <li class="active">🔥 热销爆款推荐</li>
+            <li>🍏 新鲜水果蔬菜</li>
+            <li>🥛 粮油副食酒饮</li>
+            <li>🍪 休闲零食甜品</li>
+            <li>🧻 个人护理日化</li>
+        </ul>
+    </div>
+
+    <div class="goods-section">
+        <div class="section-title">
+            <span>🔥 今日热卖爆款</span>
+            <a href="goods_list.html">查看全部商品 &raquo;</a>
+        </div>
+
+        <div class="goods-grid" id="goods-container">
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    &copy; 2026 线上超市 版权所有 | 系统维护部：郑策
+</div>
+
+<script>
+    window.onload = function() {
+    fetch('http://localhost:8080/goods/getAll')
+        .then(res => res.json())
+        .then(data => {
+            const container = document.getElementById('goods-container');
+            container.innerHTML = '';
+
+            data.forEach(item => {
+                // 拼接本地路径，例如 /images/cola.jpg
+                const localImgUrl = '/' + item.image_url;
+
+                // 【核心修改点】不写死兜底图，而是生成一个跟 item.id 绑定的 Picsum 地址
+                // 这样Picsum会根据不同的id生成完全不同的、不重样的图片
+                const uniqueBackupImgUrl = `https://picsum.photos/seed/${item.id}/300/300`;
+
+                container.innerHTML += `
+                    <div class="goods-card">
+                        <div class="img-placeholder">
+                            <img src="${localImgUrl}"
+                                 onerror="this.src='${uniqueBackupImgUrl}'; console.log('图片加载失败，已切换兜底。ID: ${item.id}');"
+                                 alt="${item.name}">
+                        </div>
+                        <div class="goods-title">${item.name}</div>
+                        <div class="price-row">
+                            <span class="price-tag">￥${item.price}</span>
+                            <button class="btn-cart" onclick="addToCart(event, '${item.name}', ${item.price})">加入购物车</button>
+                        </div>
+                    </div>`;
+            });
+        })
+        .catch(err => console.error('数据加载异常:', err));
+};
+    // ... 保持 addToCart 函数不变 ...
+</script>
+</body>
+</html>

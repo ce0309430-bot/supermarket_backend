@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>商品管理 - 后台系统</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; background-color: #f4f6f9; }
+        .sidebar { width: 220px; background-color: #2c3e50; min-height: 100vh; color: white; position: fixed; }
+        .sidebar h2 { text-align: center; font-size: 18px; padding: 20px 0; margin: 0; background: #1a252f; }
+        .menu-list { list-style: none; padding: 0; margin: 0; }
+        .menu-list li { padding: 15px 20px; color: #ecf0f1; font-size: 14px; border-left: 4px solid transparent; cursor: pointer; transition: all 0.2s; }
+        .menu-list li.active, .menu-list li:hover { background: #34495e; border-left-color: #3498db; color: white; }
+        .main-wrapper { margin-left: 220px; flex: 1; }
+        .top-bar { background: white; padding: 15px 30px; display: flex; justify-content: flex-end; align-items: center; border-bottom: 1px solid #e1e4e8; }
+        .content-area { padding: 30px; }
+        .content-area h2 { margin-top: 0; font-size: 22px; margin-bottom: 25px; }
+        .table-card { background: white; border-radius: 6px; border: 1px solid #e1e4e8; overflow: hidden; }
+        .admin-table { width: 100%; border-collapse: collapse; text-align: left; }
+        .admin-table th, .admin-table td { padding: 12px 20px; font-size: 14px; border-bottom: 1px solid #eee; }
+        .admin-table th { background-color: #f8f9fa; color: #555; }
+        .btn-action { padding: 4px 10px; border: 1px solid #ccc; font-size: 12px; background: white; cursor: pointer; border-radius: 3px; margin-right: 5px; }
+        .btn-edit { color: #3498db; border-color: #3498db; }
+        .btn-del { color: #e74c3c; border-color: #e74c3c; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>超市收银管理后台</h2>
+        <ul class="menu-list">
+            <li onclick="window.location.href='admin_index.html'">📊 个人信息概览</li>
+            <li class="active" onclick="window.location.href='admin_goods.html'">📦 商品基础管理</li>
+            <li onclick="window.location.href='admin_goods_add.html'">➕ 新增商品录入</li>
+            <li onclick="window.location.href='admin_order.html'">📜 历史订单流水</li>
+            <li onclick="window.location.href='index.html'" style="background:#453cc0; margin-top:20px; text-align:center;">返回前台首页</li>
+        </ul>
+    </div>
+
+    <div class="main-wrapper">
+        <div class="top-bar">
+            <span style="font-size: 14px; color: #555;">欢迎登录，系统管理员：<strong>Admin</strong></span>
+        </div>
+
+        <div class="content-area">
+            <h2>商品基础管理列表</h2>
+            
+            <div class="table-card">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>商品编号</th>
+                            <th>商品名称</th>
+                            <th>品类</th>
+                            <th>单价</th>
+                            <th>当前库存</th>
+                            <th>基本操作</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>10001</td>
+                            <td>烟台红富士苹果 1kg 装</td>
+                            <td>新鲜水果</td>
+                            <td>￥15.80</td>
+                            <td>150 件</td>
+                            <td>
+                                <button class="btn-action btn-edit">编辑</button>
+                                <button class="btn-action btn-del">删除</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>10002</td>
+                            <td>特仑苏高钙纯牛奶 250ml*12</td>
+                            <td>粮油副食</td>
+                            <td>￥65.00</td>
+                            <td>88 件</td>
+                            <td>
+                                <button class="btn-action btn-edit">编辑</button>
+                                <button class="btn-action btn-del">删除</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>10003</td>
+                            <td>乐事无限薯片原味 104g/罐</td>
+                            <td>休闲零食</td>
+                            <td>￥8.50</td>
+                            <td>420 件</td>
+                            <td>
+                                <button class="btn-action btn-edit">编辑</button>
+                                <button class="btn-action btn-del">删除</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
